@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book reliable home services easily with Service Booking Portal.">
+    <title>Service Booking Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Service Booking Portal</h1>
+        <p>Your Trusted Partner for Home Services</p>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#booking">Book Service</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to Our Service Portal</h2>
+            <p>Find trusted professionals for your everyday home service needs.</p>
+            <a href="#services">Explore Our Services</a>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+
+            <article>
+                <h3>Plumbing Services</h3>
+                <p>Get help with pipe repairs, leaks and installations.</p>
+            </article>
+
+            <article>
+                <h3>Electrical Services</h3>
+                <p>Reliable solutions for electrical repairs and maintenance.</p>
+            </article>
+
+            <article>
+                <h3>Home Cleaning</h3>
+                <p>Keep your home clean with professional cleaning services.</p>
+            </article>
+        </section>
+
+        <section id="how-it-works">
+            <h2>How It Works</h2>
+            <ol>
+                <li>Choose your required service.</li>
+                <li>Select a convenient booking date.</li>
+                <li>Confirm your booking.</li>
+                <li>Get your service at your doorstep.</li>
+            </ol>
+        </section>
+
+        <section id="booking">
+            <h2>Book a Service</h2>
+
+            <form id="booking-form">
+                <p>
+                    <label for="customer-name">Your Name:</label>
+                    <input type="text" id="customer-name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" required>
+                </p>
+
+                <p>
+                    <label for="service">Choose a Service:</label>
+                    <select id="service" required>
+                        <option value="">Select a service</option>
+                        <option value="Plumbing">Plumbing</option>
+                        <option value="Electrical">Electrical</option>
+                        <option value="Cleaning">Home Cleaning</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="booking-date">Booking Date:</label>
+                    <input type="date" id="booking-date" required>
+                </p>
+
+                <button type="submit">Submit Booking</button>
+            </form>
+
+            <p id="booking-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="call-to-action">
+            <h2>Ready to Book Your Service?</h2>
+            <p>Make your daily tasks easier with our trusted services.</p>
+            <a href="#booking">Book Your Service Today</a>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <address>
+            Email: support@serviceportal.com<br>
+            Phone: +91 98765 43210
+        </address>
+        <p>&copy; 2026 Service Booking Portal. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("booking-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("booking-message").textContent =
+                "Your booking request has been submitted successfully!";
+
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
